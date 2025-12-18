@@ -35,7 +35,6 @@ class LaporanController extends Controller
     {
         $kategori = Kategori::all();
 
-
         return view('laporan::create', compact('kategori'));
     }
 

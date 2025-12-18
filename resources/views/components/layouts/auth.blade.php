@@ -21,31 +21,18 @@
 
         body {
             font-family: 'Poppins', sans-serif;
-            background-color: #F5F5F5;
-            color: #333;
-        }
-
-        #app {
-            display: flex;
-            flex-direction: column;
+            background: #ffffff;
             min-height: 100vh;
-        }
-
-        main {
-            flex: 1;
-            padding-top: 96px;
-            padding-bottom: 80px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
         }
     </style>
 </head>
 
 <body>
-    <div id="app">\
-        <x-navbar />
-        <main>
-            {{ $slot }}
-        </main>
-        <x-footer />
+    <div id="app">
+        {{ $slot }}
     </div>
 </body>
 
